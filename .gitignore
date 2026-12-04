@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Generated local drama projects & media outputs
+projects/*
+!projects/.gitkeep
+*.wav
+*.mp3
+*.mp4
+*.mov
+
+# OS & Python cache
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/

@@ -1,0 +1,16 @@
+{
+  "name": "lany-ai-manju",
+  "displayName": "Lany AI 漫剧全流程工作室",
+  "description": "面向 Antigravity / Gemini / Claude Code / Codex 的 AI 短剧与漫剧全流程技能套装（12 个技能）：整合漫剧老李 V8.2.0-SLIM 工业化导演体系（1 总控 + 10 子技能）与 Gemini 多模态生图 / TTS 配音 / Lyria 配乐工具链。",
+  "version": "1.0.0",
+  "author": {
+    "name": "LanyXiaosheng",
+    "url": "https://github.com/LanyXiaosheng"
+  },
+  "repository": "https://github.com/LanyXiaosheng/lany-ai-manju",
+  "suggestedPrompts": [
+    "用 short-drama-director 立项一部原创 AI 漫剧，先弹出全部前置锁让我逐项确认",
+    "用 short-drama-director + gemini-manju-studio 产出角色四格板、16:9 场景五宫格提示词并用 Gemini API 直接渲染参考图",
+    "用 short-drama-director 生成第 1 集七段式视频投喂稿与离线分镜看板，并用 Gemini TTS 和 Lyria 合成配音与配乐"
+  ]
+}
